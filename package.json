@@ -1,0 +1,27 @@
+{
+  "name": "day1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "apollo-server-express": "^3.13.0",
+    "express": "^5.1.0",
+    "graphql": "^16.12.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Karim3bdullah/grapgQL-task.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Karim3bdullah/grapgQL-task/issues"
+  },
+  "homepage": "https://github.com/Karim3bdullah/grapgQL-task#readme"
+}
